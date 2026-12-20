@@ -28,7 +28,7 @@ const social = "https://www.instagram.com/apnabus.co/";
 function Brand() {
   return (
     <a href="#top" className="brand" aria-label="ApnaBus home">
-      <img src="/apnabus-logo-rounded.png" alt="" />
+      Apna<span>Bus</span>
     </a>
   );
 }
